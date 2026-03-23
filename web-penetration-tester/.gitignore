@@ -1,0 +1,25 @@
+# Sensitive — never commit
+config.env
+loot/
+*.token
+
+# Tool runtime artifacts
+.venv/
+tools/jwt_tool/
+tools/kube-bench
+tools/trivy
+jwt_tool
+
+# Scan outputs (large / sensitive)
+recon/nmap_*
+scanning/sqlmap/
+scanning/nuclei.json
+auth/jwt_*.txt
+wordlists/*.txt
+
+# Reports (distribute separately)
+reports/*.pdf
+
+# OS
+.DS_Store
+*.swp
